@@ -1,1 +1,1 @@
-<details><summary>김경훈</summary>[GitHub](https://github.com/gusdnvkfks)</details>[GitHub][1]
+<details><summary>김경훈</summary>[링크]: https://github.com/gusdnvkfks "내링크"</details>[GitHub][1]
