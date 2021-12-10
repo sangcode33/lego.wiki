@@ -1,4 +1,4 @@
-* 홈
+* [홈](https://github.com/sangcode33/legomore/wiki)
 
 * 팀
 
