@@ -1,1 +1,1 @@
-<details><summary>CLICK ME</summary> 김경훈 </details>
+<details><summary>김경훈 gusdnvkfks</summary> 김경훈 </details>
