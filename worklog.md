@@ -1,1 +1,1 @@
-<details><summary>김경훈</summary></details>[김경훈깃허브](https://github.com/gusdnvkfks)
+<details><summary>김경훈</summary>왜안나옴?</details>
