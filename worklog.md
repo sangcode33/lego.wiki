@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary>김경훈</summary>
+<summary>김장겸</summary>
 <div markdown="1">
 
 - [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
