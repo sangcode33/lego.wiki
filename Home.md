@@ -4,6 +4,11 @@
 프로젝트명: 
 레고모아 legomore
 
+기술스택: 
+FE: React, React-routerdom, 
+BE: Nodejs, Express, Mysql, Sequalize,  
+
+
 팀원: 
 권상현
 김경훈
