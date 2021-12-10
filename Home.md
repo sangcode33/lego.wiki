@@ -4,21 +4,17 @@
 ## LOGO 
 ![logo](https://user-images.githubusercontent.com/87621370/145590334-61178b75-4652-41d8-a84a-a120eb885a83.png)
 
+## About
 
 
-
-
-
-
-팀명:
+## 팀명
 알고있즘 algoitsm
 
-기술스택: 
+## 기술스택
 FE: React, React-router-dom, HTML, CSS5
 BE: Nodejs, Express, Mysql, JWT, AWS 
 
-
-팀원: 
+## 팀원
 권상현 김경훈 김장겸 오예림  
 
 목표: 
