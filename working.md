@@ -1,8 +1,8 @@
 <details>
-<summary>토글 접기/펼치기</summary>
+<summary>권상현</summary>
 <div markdown="1">
 
-권상현
+- [깃헙](https://github.com/sangcode33/)
 
 </div>
 </details>
