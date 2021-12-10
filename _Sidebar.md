@@ -3,7 +3,7 @@
 * 팀
 
 * Worklog
-  * Team Rule
+  * [Team Rule](https://github.com/sangcode33/legomore/wiki/working)
   * 기획
 
 * Requirements
