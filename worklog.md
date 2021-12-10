@@ -1,1 +1,5 @@
-<details><summary>김경훈</summary>왜안나옴?</details>
+<details><summary>김경훈</summary>
+<div markdown=1>
+- [깃헙](https://github.com/gusdnvkfks)
+</div>
+</details>
