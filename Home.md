@@ -3,6 +3,7 @@
 ![logo](https://user-images.githubusercontent.com/87621370/145590334-61178b75-4652-41d8-a84a-a120eb885a83.png)
 
 ## About
+중고거래 서비스는 많지만 그 중에서 레고 매니아들을 위한 중고거래 서비스입니다. 
 
 ## Tech Stack
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>  <img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React Router&logoColor=white"/>  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
