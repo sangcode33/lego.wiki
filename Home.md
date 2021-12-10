@@ -10,10 +10,7 @@ BE: Nodejs, Express, Mysql, JWT, AWS
 
 
 팀원: 
-권상현
-김경훈 
-김장겸  
-오예림  
+권상현 김경훈 김장겸 오예림  
 
 목표: 
 legomore 레고모아 배포 성공
