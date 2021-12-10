@@ -11,7 +11,7 @@
 
 ## TEAM algoitsm 알고있즘
 - TEAM algoitsm 알고있즘은 코드스테이츠에서 진행한 2주간의 프로젝트를 계기로 결성된 SEB 34기 팀입니다. 
-- 반복되는 문제를 해결하기 위한 절차 방법인 알고리즘처럼, 가장 작은 단위부터 차근차근 풀어나가면서 그 방법을 알아내고자 합니다. 
+- 반복되는 문제를 해결하는 절차 방법인 알고리즘처럼, 가장 작은 단위부터 차근차근 풀어나가면서 그 방법을 알아내고자 합니다. 
 
 <img src="https://img.shields.io/badge/BackEnd-E3000B?style=flat-square"/> <img src="https://img.shields.io/badge/권상현-FFED00?style=flat-square"/> [<img src="https://img.shields.io/badge/sangcode33-181717?style=flat-square&logo=GitHub&logoColor=white"/>](https://github.com/sangcode33/)  
 <img src="https://img.shields.io/badge/BackEnd-E3000B?style=flat-square"/> <img src="https://img.shields.io/badge/김경훈-FFED00?style=flat-square"/> [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/>](https://github.com/gusdnvkfks/)  
