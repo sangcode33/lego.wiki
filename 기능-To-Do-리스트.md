@@ -1,9 +1,8 @@
-**BareMinmum** // 
-<span style="color:blue">**Advanced**</span>
+**BareMinmum** // *Advanced**
 1. 시스템 아키텍처 
-* JWT를 이용한 로그인 구현
-* 권한 부여(Authorization)에 따른 기능의 접근 제한 구현 (예- 일반 사용자, 관리자 권한)
-* OAuth 2.0을 이용한 소셜 로그인
+* [**BareMinmum**]JWT를 이용한 로그인 구현
+* [**BareMinmum**]권한 부여(Authorization)에 따른 기능의 접근 제한 구현 (예- 일반 사용자, 관리자 권한)
+* [**BareMinmum**]OAuth 2.0을 이용한 소셜 로그인
 
 2. UI/UX
 * 회원가입, 로그인, 로그아웃, 마이페이지, 회원탈퇴 기능 구현
