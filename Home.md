@@ -5,7 +5,7 @@
 레고모아 legomore
 
 기술스택: 
-FE: React, React-routerdom, HTML, CSS5
+FE: React, React-router-dom, HTML, CSS5
 BE: Nodejs, Express, Mysql, JWT, AWS 
 
 
