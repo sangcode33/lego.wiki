@@ -21,7 +21,7 @@
 <summary>김장겸</summary>
 <div markdown="1">
 
-- [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
+- [<img src="https://img.shields.io/badge/codedot21-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
   - 장겸
 
 </div>
