@@ -4,7 +4,7 @@
 
 - [<img src="https://img.shields.io/badge/sangcode33-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/sangcode33/)
 - Position: Back-End
-- Stack: 
+- Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
 
 </div>
@@ -16,7 +16,7 @@
 
 - [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/gusdnvkfks/)
 - Position: Back-End
-- Stack: 
+- Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
 
 </div>
@@ -28,7 +28,7 @@
 
 - [<img src="https://img.shields.io/badge/codedot21-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
 - Position: Front-End
-- Stack: 
+- Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
 
 </div>
@@ -40,7 +40,7 @@
 
 - [<img src="https://img.shields.io/badge/riaoh-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
 - Position: Front-End
-- Stack: 
+- Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
 
 </div>
