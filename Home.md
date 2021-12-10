@@ -37,8 +37,8 @@
 컴포넌트가 아닌 파일명: camelCase
 서버 파일명: kebab-case
 
-컴포넌트 작성 시 규칙
-로직(Container) / 뷰(Component) 분리
+//컴포넌트 작성 시 규칙
+로직(Container) / 뷰(Component) 분리   --  알아 볼 것!
 네이밍(styled-component) - 역할과 같이
 Container 최상단에 한번만이니까 prefix 없이
 styled 컴포넌트'만' 사용하기
