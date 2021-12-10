@@ -7,6 +7,8 @@
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
   - **Basic**
+    - 아이디어 기획
+    - 프로토타입 작성 
   - **Front**
   - **Back**
 
@@ -38,6 +40,7 @@
 - Contributions:
   - **Basic**
   - **Front**
+    - 
   - **Back**
 
 </div>
