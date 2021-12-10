@@ -8,7 +8,7 @@
   * [Requirements](https://github.com/sangcode33/legomore/wiki/Requirements)
   * [DB schema](https://github.com/sangcode33/legomore/wiki/DB-schema)
   * [Prototype](https://github.com/sangcode33/legomore/wiki/Prototype)
-  * [Wireframe](https://github.com/sangcode33/legomore/wiki/Prototype)
+  * [Wireframe](https://github.com/sangcode33/legomore/wiki/Wireframe)
   * [UI Design](https://github.com/sangcode33/legomore/wiki/UI-Design)
   * [Final App View](https://github.com/sangcode33/legomore/wiki/Final-App-View)
   * [API](https://github.com/sangcode33/legomore/wiki/API)
