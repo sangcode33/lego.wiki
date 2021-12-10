@@ -1,3 +1,4 @@
+<span style="color:red">붉은 색</span>
 1. 시스템 아키텍처 
 * [**BareMinmum**] JWT를 이용한 로그인 구현
 * [**BareMinmum**] 권한 부여(Authorization)에 따른 기능의 접근 제한 구현 (예- 일반 사용자, 관리자 권한)
