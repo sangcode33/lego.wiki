@@ -22,7 +22,7 @@
 <div markdown="1">
 
 - [<img src="https://img.shields.io/badge/codedot21-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
-  - Position: Front-End
+- Position: Front-End
 
 </div>
 </details>
