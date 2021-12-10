@@ -7,7 +7,7 @@
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
   - **Basic**
-    - 아이디어 기획
+    - 아이디어 기획 
     - 프로토타입 작성 
   - **Front**
   - **Back**
@@ -24,6 +24,8 @@
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
   - **Basic**
+    - 아이디어 기획 
+    - 프로토타입 작성 
   - **Front**
   - **Back**
 
@@ -39,8 +41,12 @@
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
   - **Basic**
+    - 아이디어 기획 
+    - 프로토타입 작성 
   - **Front**
-    - 
+    - 와이어프레임 작성 
+    - 플로우차트 작성 
+    - 컨포넌트 구조 작성 
   - **Back**
 
 </div>
@@ -55,7 +61,12 @@
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
   - **Basic**
+    - 아이디어 기획 
+    - 프로토타입 작성 
   - **Front**
+    - 와이어프레임 작성 
+    - 플로우차트 작성 
+    - 컨포넌트 구조 작성 
   - **Back**
 
 </div>
