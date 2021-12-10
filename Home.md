@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/> <img src="https://img.shields.io/badge/JSON Web Tokens-000000?style=flat-square&logo=JSON Web Tokens&logoColor=white"/> <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/>
 
 ## TEAM algoitsm 알고있즘
-- TEAM algoitsm 알고있즘은 코드스테이츠에서 진행한 2주간의 프로젝트를 계기로 결성된 SEB 34기 4명의 팀입니다. 
+- TEAM algoitsm 알고있즘은 코드스테이츠에서 진행한 2주간의 프로젝트를 계기로 결성된 SEB 34기 팀입니다. 
 - 반복되는 문제를 해결하기 위한 절차나 방법인 알고리즘처럼, 가장 작은 단위부터 차근차근 풀어나가면서 그 방법을 알아내고자 합니다. 
 
 <img src="https://img.shields.io/badge/BackEnd-E3000B?style=flat-square"/> <img src="https://img.shields.io/badge/권상현-FFED00?style=flat-square"/> [<img src="https://img.shields.io/badge/sangcode33-181717?style=flat-square&logo=GitHub&logoColor=white"/>](https://github.com/sangcode33/)  
