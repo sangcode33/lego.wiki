@@ -16,7 +16,12 @@
   - 요청/응답 및 JSON 키/값 형식 기술
 
 ## Advanced 
+- 검색 필터링 기능
+- 모바일 환경 대응 및 반응형 웹
 - OAuth 2.0을 이용한 소셜 로그인
-
+- ORM 사용 
+  - sequelize
 
 ## Nighmare
+- 무한 스크롤
+- socket.io를 이용한 실시간 통신
