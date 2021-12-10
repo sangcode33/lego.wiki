@@ -11,7 +11,7 @@
   * [Wireframe](https://github.com/sangcode33/legomore/wiki/Prototype)
   * [UI Design](https://github.com/sangcode33/legomore/wiki/UI-Design)
   * [Final App View](https://github.com/sangcode33/legomore/wiki/Final-App-View)
-  * API
-  * FlowChart
+  * [API](https://github.com/sangcode33/legomore/wiki/API)
+  * [FlowChart](https://github.com/sangcode33/legomore/wiki/FlowChart)
 * 기술 레퍼런스
 
