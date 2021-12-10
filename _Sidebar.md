@@ -1,12 +1,11 @@
 * [홈](https://github.com/sangcode33/legomore/wiki)
 
 * 팀
-
-* Worklog
+  * Worklog
   * [Team Rule](https://github.com/sangcode33/legomore/wiki/working)
-  * 기획
 
-* Requirements
+* 기획
+  * Requirements
   * DB schema
   * Prototype
   * Wireframe
