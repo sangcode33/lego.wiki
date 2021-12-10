@@ -1,8 +1,17 @@
+# 프로젝트 소개 
+레고모아 legomore
+
+## LOGO 
+![logo](https://user-images.githubusercontent.com/87621370/145590334-61178b75-4652-41d8-a84a-a120eb885a83.png)
+
+
+
+
+
+
+
 팀명:
 알고있즘 algoitsm
-
-프로젝트명: 
-레고모아 legomore
 
 기술스택: 
 FE: React, React-router-dom, HTML, CSS5
