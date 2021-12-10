@@ -5,7 +5,7 @@
   * Team Rule
 
 * 기획
-  * Requirements
+  * [Requirements](https://github.com/sangcode33/legomore/wiki/Requirements)
   * DB schema
   * Prototype
   * Wireframe
