@@ -3,7 +3,13 @@
 ![logo](https://user-images.githubusercontent.com/87621370/145590334-61178b75-4652-41d8-a84a-a120eb885a83.png)
 
 ## About
-중고거래 서비스는 많지만 그 중에서 레고 매니아들을 위한 중고거래 서비스입니다. 
+### 레고매니아인 당신! 한 곳에서 쉽게 당신의 장식장을 채워가세요
+구하기 힘든 한정판부터 단종된 레어 제품까지 
+레고의 모든 것을 모았어요
+
+### 누구보다 빠르게 정보를 얻어가세요
+실시간 올라오는 오프라인 판매 소식
+절대 놓치지 마세요
 
 ## Tech Stack
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>  <img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React Router&logoColor=white"/>  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
