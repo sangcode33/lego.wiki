@@ -1,9 +1,7 @@
 * [홈](https://github.com/sangcode33/legomore/wiki)
-
 * 팀
   * [Worklog](https://github.com/sangcode33/legomore/wiki/worklog)
   * [Team Rule](https://github.com/sangcode33/legomore/wiki/Teamrule)
-
 * 기획
   * [Requirements](https://github.com/sangcode33/legomore/wiki/Requirements)
   * [DB schema](https://github.com/sangcode33/legomore/wiki/DB-schema)
