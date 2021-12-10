@@ -6,6 +6,9 @@
 - Position: Back-End
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
+  - **Basic**
+  - **Front**
+  - **Back**
 
 </div>
 </details>
@@ -18,6 +21,9 @@
 - Position: Back-End
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
+  - **Basic**
+  - **Front**
+  - **Back**
 
 </div>
 </details>
@@ -30,6 +36,9 @@
 - Position: Front-End
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
+  - **Basic**
+  - **Front**
+  - **Back**
 
 </div>
 </details>
@@ -38,10 +47,13 @@
 <summary>오예림</summary>
 <div markdown="1">
 
-- [<img src="https://img.shields.io/badge/riaoh-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
+- [<img src="https://img.shields.io/badge/riaoh-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/riaoh/)
 - Position: Front-End
 - Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
 - Contributions:
+  - **Basic**
+  - **Front**
+  - **Back**
 
 </div>
 </details>
