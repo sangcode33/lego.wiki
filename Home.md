@@ -1,8 +1,12 @@
 # LEGOMORE 레고모아 
 ## LOGO 
 ![lego1](https://user-images.githubusercontent.com/87621370/145756480-cceb471b-6f68-418c-92f4-ad41728b1f26.png)
+![lego2](https://user-images.githubusercontent.com/87621370/145756572-bc507551-062e-45e7-8b68-d34aa835e744.png)
+<img width="299" alt="lego3" src="https://user-images.githubusercontent.com/87621370/145756582-158a964a-2fb9-4514-88a0-cf1e5f0a4d7c.png">
+![lego4](https://user-images.githubusercontent.com/87621370/145756588-52ed5d58-3f5b-4979-8cab-fca41d2b42a9.png)
 
 ## About
+![lego4](https://user-images.githubusercontent.com/87621370/145756588-52ed5d58-3f5b-4979-8cab-fca41d2b42a9.png)
 ### 레고매니아인 당신! 한 곳에서 쉽게 당신의 장식장을 채워가세요
 구하기 힘든 한정판부터 단종된 레어 제품까지 
 레고의 모든 것을 모았어요
