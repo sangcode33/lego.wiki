@@ -1,6 +1,6 @@
 # LEGOMORE 레고모아 
 ## LOGO 
-![logo](https://user-images.githubusercontent.com/87621370/145590334-61178b75-4652-41d8-a84a-a120eb885a83.png)
+![lego1](https://user-images.githubusercontent.com/87621370/145756480-cceb471b-6f68-418c-92f4-ad41728b1f26.png)
 
 ## About
 ### 레고매니아인 당신! 한 곳에서 쉽게 당신의 장식장을 채워가세요
