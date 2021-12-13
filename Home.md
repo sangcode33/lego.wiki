@@ -2,9 +2,6 @@
 ## LOGO 
 ![lego2](https://user-images.githubusercontent.com/87621370/145757150-646e2f7d-f248-43c9-a1d4-7c02999d4070.png)
 
-
-<img width="299" alt="lego3" src="https://user-images.githubusercontent.com/87621370/145756582-158a964a-2fb9-4514-88a0-cf1e5f0a4d7c.png">
-
 ## About
 ![lego4](https://user-images.githubusercontent.com/87621370/145756588-52ed5d58-3f5b-4979-8cab-fca41d2b42a9.png)
 ### 레고매니아인 당신! 한 곳에서 쉽게 당신의 장식장을 채워가세요
