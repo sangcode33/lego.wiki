@@ -1,5 +1,8 @@
 # LEGOMORE 레고모아 
 ## LOGO 
+![lego2](https://user-images.githubusercontent.com/87621370/145757150-646e2f7d-f248-43c9-a1d4-7c02999d4070.png)
+
+
 <img width="299" alt="lego3" src="https://user-images.githubusercontent.com/87621370/145756582-158a964a-2fb9-4514-88a0-cf1e5f0a4d7c.png">
 
 ## About
