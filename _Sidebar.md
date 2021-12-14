@@ -12,4 +12,5 @@
   * [API](https://github.com/sangcode33/legomore/wiki/API)
   * [FlowChart](https://github.com/sangcode33/legomore/wiki/FlowChart)
 * 기술 레퍼런스
+* 회의록
 
